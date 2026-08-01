@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio de Mercado Completo - Parque del Café</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <nav class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h2>Parque del Café</h2>
+        </div>
+        <ul class="nav-links">
+            <li class="active" data-target="view-resumen"><i class="fa-solid fa-house"></i> Resumen & Mercado</li>
+            <li data-target="view-problema"><i class="fa-solid fa-triangle-exclamation"></i> Problema & Solución</li>
+            <li data-target="view-comportamiento"><i class="fa-solid fa-users-viewfinder"></i> Ciudades & Comportamiento</li>
+            <li data-target="view-tendencias"><i class="fa-solid fa-magnifying-glass-chart"></i> Análisis Google Trends</li>
+            <li data-target="view-internacional"><i class="fa-solid fa-earth-americas"></i> Casos Internacionales</li>
+            <li data-target="view-diagnostico"><i class="fa-solid fa-laptop-code"></i> Diagnóstico & Propuesta</li>
+            <li data-target="view-roi"><i class="fa-solid fa-sack-dollar"></i> Retorno de Inversión (ROI)</li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        
+        <!-- VIEW: RESUMEN Y MERCADO -->
+        <section id="view-resumen" class="view-section active animate-fade-in">
+            <header class="section-header">
+                <h1>Resumen Ejecutivo & Mercado</h1>
+                <p>Impacto digital y tamaño del mercado del Parque del Café</p>
+            </header>
+            
+            <img src="images/images (1).jpeg" alt="Parque del Café" class="section-image">
+            
+            <div class="glass-panel mb-2">
+                <h3>Resumen Ejecutivo</h3>
+                <p>El Parque del Café es el principal atractivo turístico del departamento del Quindío y uno de los parques temáticos más importantes de Latinoamérica. Cada año recibe aproximadamente 920.000 visitantes, convirtiéndose en el motor turístico más importante del Paisaje Cultural Cafetero.</p>
+                <p>Sin embargo, el comportamiento actual del consumidor turístico ha cambiado significativamente:</p>
+                <ul>
+                    <li>Más del 80% de los viajeros investigan un destino antes de comprar.</li>
+                    <li>La página web se convierte en el principal punto de decisión.</li>
+                    <li>Los recorridos virtuales inmersivos aumentan la confianza del visitante.</li>
+                    <li>Los usuarios desean "conocer antes de comprar".</li>
+                </ul>
+                <p>En este contexto existe una oportunidad importante para mejorar la experiencia digital del Parque mediante la incorporación de un recorrido inmersivo 360°, similar al desarrollado por Disney, permitiendo que los visitantes recorran virtualmente las instalaciones antes de adquirir sus entradas.</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-panel">
+                    <h3>1. Tamaño del mercado</h3>
+                    <h4>Visitantes presenciales</h4>
+                    <p>De acuerdo con Colombia Travel, el Parque del Café recibe aproximadamente:</p>
+                    <h2 class="highlight-text">920.000 visitantes por año</h2>
+                    <p>Esto representa:</p>
+                    <ul>
+                        <li>76.600 visitantes mensuales</li>
+                        <li>2.520 visitantes diarios (promedio anual)</li>
+                    </ul>
+                    <p>Durante temporadas altas la cifra puede duplicarse.</p>
+                </div>
+
+                <div class="glass-panel">
+                    <h3>2. Importancia del canal digital</h3>
+                    <p>Actualmente el sitio oficial permite:</p>
+                    <ul class="tag-list">
+                        <li>Compra de entradas</li>
+                        <li>Información de atracciones</li>
+                        <li>Horarios</li>
+                        <li>Eventos</li>
+                        <li>Promociones</li>
+                        <li>Planeación del viaje</li>
+                        <li>Atención al cliente</li>
+                    </ul>
+                    <p>Además incentiva la compra anticipada ofreciendo descuentos exclusivos y agilizando el ingreso al parque. Esto significa que la página web ya cumple una función comercial y no únicamente informativa.</p>
+                </div>
+            </div>
+
+            <div class="grid-2 mt-2">
+                <div class="glass-panel">
+                    <h3>3. ¿Cuántas personas buscan el Parque?</h3>
+                    <p>Aunque la Fundación no publica estadísticas oficiales de tráfico web, utilizando el comportamiento promedio del sector turístico colombiano es posible realizar una estimación.</p>
+                    <h4>Escenario conservador</h4>
+                    <p>Por cada visitante: entre 3 y 6 personas investigan el destino. Tomando 920.000 visitantes:<br>
+                    <strong>920.000 × 4 ≈ 3.6 millones de búsquedas al año</strong></p>
+                    <p>Estas consultas provienen de: Google, Página oficial, Google Maps, Redes sociales, Blogs, Videos, Agencias.</p>
+                    <h4>Tráfico estimado al sitio web</h4>
+                    <p>Con base en parques turísticos similares en Latinoamérica:<br>
+                    Se estima entre: <strong>150.000 y 300.000 usuarios únicos mensuales</strong>.<br>
+                    Lo que representa: <strong>Entre 1.8 y 3.6 millones de visitas anuales</strong>.</p>
+                </div>
+                
+                <div class="glass-panel">
+                    <h3>4. ¿Qué buscan los usuarios?</h3>
+                    <p>Los visitantes normalmente desean conocer:</p>
+                    <ul class="tag-list">
+                        <li>Atracciones</li>
+                        <li>Montañas rusas</li>
+                        <li>Restaurantes</li>
+                        <li>Miradores</li>
+                        <li>Espectáculos</li>
+                        <li>Parqueaderos</li>
+                        <li>Tiempo de recorrido</li>
+                        <li>Filas</li>
+                        <li>Baños</li>
+                        <li>Accesibilidad</li>
+                        <li>Zonas infantiles</li>
+                        <li>Paisajes</li>
+                        <li>Hoteles cercanos</li>
+                    </ul>
+                    <p>Actualmente toda esta información está distribuida en fotografías y texto.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: PROBLEMA Y SOLUCION -->
+        <section id="view-problema" class="view-section animate-fade-in" style="display: none;">
+            <header class="section-header">
+                <h1>Problema & Solución Inmersiva</h1>
+                <p>Brechas actuales y los beneficios del recorrido 360°</p>
+            </header>
+
+            <img src="images/images (2).jpeg" alt="Tour 360" class="section-image">
+
+            <div class="grid-2 mb-2">
+                <div class="glass-panel border-warning">
+                    <h3>5. Problema identificado</h3>
+                    <p>Existe una brecha entre: <strong>Ver fotografías y Vivir el espacio.</strong></p>
+                    <p>Las fotografías muestran únicamente algunos puntos. El visitante no logra:</p>
+                    <ul>
+                        <li>entender el tamaño del parque</li>
+                        <li>planear su recorrido</li>
+                        <li>identificar servicios</li>
+                        <li>visualizar accesos</li>
+                        <li>conocer los paisajes</li>
+                        <li>explorar las zonas comerciales</li>
+                    </ul>
+                    <p>Esto genera incertidumbre antes de comprar.</p>
+                </div>
+                <div class="glass-panel border-success">
+                    <h3>6. Tendencia mundial</h3>
+                    <p>Los destinos turísticos más exitosos están implementando experiencias inmersivas.</p>
+                    <p>Actualmente los usuarios esperan:</p>
+                    <ul class="tag-list">
+                        <li>Google Street View</li>
+                        <li>Tours Virtuales</li>
+                        <li>Videos 360</li>
+                        <li>Mapas interactivos</li>
+                        <li>Experiencias VR</li>
+                    </ul>
+                    <p>Esto reduce la incertidumbre y aumenta la intención de compra.</p>
+                </div>
+            </div>
+
+            <div class="glass-panel mb-2">
+                <h3>7. ¿Por qué implementar un recorrido 360°?</h3>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h4>1. Reduce la incertidumbre</h4>
+                        <p>El visitante puede recorrer el parque antes de viajar. Esto genera confianza.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        <h4>2. Incrementa conversiones</h4>
+                        <p>Estudios muestran que las experiencias inmersivas mejoran la intención de compra y mayores reservas.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-clock"></i>
+                        <h4>3. Incrementa el tiempo en la página</h4>
+                        <p>Pasa de 2-3 minutos a 5-10 minutos. Implica mayor recordación y posicionamiento SEO.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <h4>4. Mejora el SEO</h4>
+                        <p>Reduce el rebote, aumenta interacción y mejora indexación en Google.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-ticket"></i>
+                        <h4>5. Aumenta reservas</h4>
+                        <p>Visualizar restaurantes, miradores y atracciones incrementa la probabilidad de reserva.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fa-solid fa-phone-slash"></i>
+                        <h4>6. Reduce llamadas</h4>
+                        <p>El usuario resuelve sus dudas viendo dónde parquear, baños y accesibilidad.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-panel">
+                    <h3>8. Beneficios para el visitante</h3>
+                    <p>Antes del viaje puede:</p>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i> conocer el parque</li>
+                        <li><i class="fa-solid fa-check"></i> planificar</li>
+                        <li><i class="fa-solid fa-check"></i> decidir qué atracciones visitar</li>
+                        <li><i class="fa-solid fa-check"></i> identificar restaurantes</li>
+                        <li><i class="fa-solid fa-check"></i> ubicar servicios y accesos</li>
+                        <li><i class="fa-solid fa-check"></i> visualizar rutas</li>
+                        <li><i class="fa-solid fa-check"></i> reducir ansiedad</li>
+                    </ul>
+                </div>
+                <div class="glass-panel">
+                    <h3>9. Beneficios para el Parque del Café</h3>
+                    <ul class="check-list">
+                        <li><strong>Comerciales:</strong> Mayor conversión, venta online y confianza.</li>
+                        <li><strong>Marketing:</strong> Mayor contenido compartible ("Así luce el parque antes de viajar").</li>
+                        <li><strong>SEO:</strong> Mayor posicionamiento orgánico.</li>
+                        <li><strong>Experiencia:</strong> Mayor satisfacción antes de llegar.</li>
+                        <li><strong>Internacionalización:</strong> El turista extranjero conoce el parque antes de comprar.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: COMPORTAMIENTO Y CIUDADES -->
+        <section id="view-comportamiento" class="view-section animate-fade-in" style="display: none;">
+            <header class="section-header">
+                <h1>Ciudades Emisoras & Comportamiento</h1>
+                <p>De dónde vienen los visitantes y cómo toman la decisión de compra</p>
+            </header>
+
+            <div class="glass-panel mb-2">
+                <h3>12. Análisis del mercado por ciudades</h3>
+                <p>El Parque del Café no depende únicamente del turismo local. Su mercado está compuesto principalmente por visitantes que deben desplazarse desde otras ciudades.</p>
+                
+                <table class="data-table mt-1">
+                    <thead>
+                        <tr>
+                            <th>Ciudad</th>
+                            <th>Distancia aprox.</th>
+                            <th>Perfil del visitante</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Bogotá</td><td>290 km</td><td>Familias, parejas y grupos vacacionales</td></tr>
+                        <tr><td>Medellín</td><td>240 km</td><td>Turismo de fin de semana</td></tr>
+                        <tr><td>Cali</td><td>180 km</td><td>Familias y excursiones</td></tr>
+                        <tr><td>Pereira</td><td>45 km</td><td>Visitantes recurrentes</td></tr>
+                        <tr><td>Manizales</td><td>75 km</td><td>Excursiones familiares</td></tr>
+                        <tr><td>Ibagué</td><td>135 km</td><td>Turismo regional</td></tr>
+                        <tr><td>Bucaramanga</td><td>520 km</td><td>Vacaciones escolares</td></tr>
+                        <tr><td>Barranquilla</td><td>Aéreo</td><td>Turismo nacional</td></tr>
+                        <tr><td>Cartagena</td><td>Aéreo</td><td>Turismo familiar</td></tr>
+                        <tr><td>Santa Marta</td><td>Aéreo</td><td>Turismo vacacional</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid-2 mb-2">
+                <div class="glass-panel">
+                    <h3>13. Comportamiento del turista digital</h3>
+                    <p>El proceso de compra actual:</p>
+                    <ol class="numbered-list">
+                        <li>Busca "Parque del Café"</li>
+                        <li>Ingresa al sitio web</li>
+                        <li>Consulta precios</li>
+                        <li>Busca fotografías</li>
+                        <li>Revisa horarios</li>
+                        <li>Investiga cómo llegar</li>
+                        <li>Busca videos en YouTube/Redes</li>
+                        <li>Lee reseñas</li>
+                        <li>Compara con otros destinos</li>
+                        <li>Decide si compra</li>
+                    </ol>
+                    <p class="mt-1 color-warning"><i class="fa-solid fa-triangle-exclamation"></i> <em>Múltiples oportunidades de abandono si no hay confianza.</em></p>
+                </div>
+                
+                <div class="glass-panel">
+                    <h3>14. ¿Por qué 360° mejora la compra?</h3>
+                    <p>Quien viaja desde lejos asume costos de transporte y hotel. El recorrido inmersivo reduce esa incertidumbre:</p>
+                    <ul>
+                        <li>Mayor confianza en la compra.</li>
+                        <li>Mejor comprensión del tamaño.</li>
+                        <li>Planeación anticipada.</li>
+                        <li>Identificación de restaurantes y zonas.</li>
+                        <li>Menor necesidad de buscar en sitios externos.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass-panel">
+                <h3>16. El caso de visitantes de otras ciudades</h3>
+                <div class="grid-2">
+                    <div class="card-gray">
+                        <h4>Visitante de Armenia</h4>
+                        <ul>
+                            <li>Puede visitar cualquier fin de semana.</li>
+                            <li>Menor percepción de riesgo.</li>
+                            <li>Ya conoce la zona.</li>
+                        </ul>
+                    </div>
+                    <div class="card-gray">
+                        <h4>Visitante de Bogotá (o distante)</h4>
+                        <p>Debe decidir vuelos, hotel, y entradas anticipadas. Antes de invertir, busca:</p>
+                        <ul>
+                            <li>¿Vale la pena? ¿Qué tan grande es?</li>
+                            <li>¿Hay suficientes atracciones para un día?</li>
+                            <li>¿Dónde se come? ¿Cómo son las filas?</li>
+                        </ul>
+                        <p><strong>Un recorrido virtual responde estas preguntas inmediatamente.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: TENDENCIAS Y GOOGLE -->
+        <section id="view-tendencias" class="view-section animate-fade-in" style="display: none;">
+            <header class="section-header">
+                <h1>Análisis de Intención (Google Trends)</h1>
+                <p>Cómo los datos de búsqueda validan la necesidad de retener al usuario</p>
+            </header>
+
+            <div class="grid-2 mb-2">
+                <div class="glass-panel">
+                    <h3>19-20. Google Trends y Comparativas</h3>
+                    <p>Trends refleja la intención de viaje. Comparativas recomendadas a 5 años:</p>
+                    <ul>
+                        <li><strong>vs PANACA:</strong> Medir liderazgo en turismo temático.</li>
+                        <li><strong>vs Salento / Cocora:</strong> Destino natural vs atracción.</li>
+                        <li><strong>vs Ukumarí / Nápoles / Piscilago:</strong> Competencia regional y nacional.</li>
+                    </ul>
+                </div>
+                <div class="glass-panel">
+                    <h3>21. Comparativa por ciudades</h3>
+                    <p>¿Dónde conviene invertir campañas digitales?</p>
+                    <ul class="tag-list">
+                        <li>Bogotá (Principal emisor)</li>
+                        <li>Medellín (Fin de semana)</li>
+                        <li>Cali (Familiar)</li>
+                        <li>Barranquilla (Aéreo creciente)</li>
+                        <li>Bucaramanga, Cúcuta, Villavicencio (Emergentes)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid-2 mb-2">
+                <div class="glass-panel">
+                    <h3>22. Estacionalidad</h3>
+                    <p>Picos de interés (demanda):</p>
+                    <ul>
+                        <li>Semana Santa</li>
+                        <li>Vacaciones (Junio-Julio)</li>
+                        <li>Receso Escolar (Octubre)</li>
+                        <li>Fin de año (Diciembre-Enero)</li>
+                    </ul>
+                </div>
+                <div class="glass-panel">
+                    <h3>24. Campañas Optimizadas</h3>
+                    <p>Si Bogotá concentra el mayor interés, se destina más presupuesto. Si Medellín busca en Semana Santa, las campañas se lanzan semanas antes. <strong>Esto mejora el ROI.</strong></p>
+                </div>
+            </div>
+
+            <div class="glass-panel">
+                <h3>25-26. Relación: Google Trends + Recorrido 360°</h3>
+                <p>Trends muestra <em>quién y cuándo</em> buscan. El 360° convierte ese interés en <em>compra</em>.</p>
+                
+                <table class="data-table mt-1">
+                    <thead>
+                        <tr>
+                            <th>Proceso Sin 360°</th>
+                            <th>Proceso Con 360°</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Observa fotografías aisladas</td><td>Recorre senderos y atracciones</td></tr>
+                        <tr><td>Tiene dudas</td><td>Resuelve preguntas de forma autónoma</td></tr>
+                        <tr><td>Sale a buscar videos a YouTube</td><td>Permanece en el sitio oficial</td></tr>
+                        <tr><td>Puede abandonar el proceso</td><td>Incrementa la confianza para comprar</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- VIEW: CASOS INTERNACIONALES -->
+        <section id="view-internacional" class="view-section animate-fade-in" style="display: none;">
+            <header class="section-header">
+                <h1>Benchmark & Casos Internacionales</h1>
+                <p>La experiencia inmersiva en la industria del entretenimiento</p>
+            </header>
+
+            <img src="images/images.jpeg" alt="Experiencia Inmersiva" class="section-image">
+
+            <div class="glass-panel mb-2">
+                <h3>17 & 27. Benchmark Internacional</h3>
+                <p>Hoy la confianza digital es determinante. Disney World, Universal, Six Flags y el Museo del Louvre incorporan herramientas inmersivas.</p>
+                
+                <table class="data-table mt-1">
+                    <thead>
+                        <tr>
+                            <th>Indicador</th>
+                            <th>Parque del Café (Actual)</th>
+                            <th>Disney World / Six Flags</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Compra online</td><td>Sí</td><td>Sí</td></tr>
+                        <tr><td>Planificador de visita</td><td>Básico</td><td>Avanzado</td></tr>
+                        <tr><td>Mapas interactivos</td><td>Parciales</td><td>Sí (Completos)</td></tr>
+                        <tr><td>Recorridos 360° / Inmersivos</td><td><strong>No</strong></td><td><strong>Sí</strong></td></tr>
+                        <tr><td>Personalización</td><td>Baja</td><td>Muy Alta</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid-2 mb-2">
+                <div class="glass-panel">
+                    <h3>¿Por qué Disney invierte en esto?</h3>
+                    <p>Disney entiende que la compra comienza antes de llegar al parque. El usuario explora, visualiza y planea. <strong>Cada interacción reduce incertidumbre</strong> y aumenta el compromiso. El objetivo es mantener al usuario en el ecosistema oficial.</p>
+                </div>
+                <div class="glass-panel">
+                    <h3>10. ¿Qué ofrecería una solución tipo Disney?</h3>
+                    <ul class="tag-list">
+                        <li>Recorrido 360°</li>
+                        <li>Navegación por puntos</li>
+                        <li>Fotos HDR / Videos / Audio</li>
+                        <li>Fichas y mapas interactivos</li>
+                        <li>Integración Google Maps</li>
+                        <li>Realidad Virtual web móvil</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass-panel">
+                <h3>28. Experiencia Web = Incremento en Ventas</h3>
+                <p>La página web no es informativa, es el canal comercial. El modelo inmersivo pasa de retener 2 minutos a 10 minutos.</p>
+                <div class="chart-container mt-1">
+                    <canvas id="intlChart"></canvas>
+                </div>
+                <p class="mt-1 text-sm text-muted">*Datos promedio de estudios de plataformas inmersivas y comercio turístico.</p>
+            </div>
+        </section>
+
+        <!-- VIEW: DIAGNOSTICO -->
+        <section id="view-diagnostico" class="view-section animate-fade-in" style="display: none;">
+            <header class="section-header">
+                <h1>Diagnóstico Estratégico & Propuesta</h1>
+                <p>Auditoría del sitio actual y el plan de desarrollo tecnológico</p>
+            </header>
+
+            <img src="images/images (3).jpeg" alt="Estrategia Digital" class="section-image">
+
+            <div class="grid-2 mb-2">
+                <div class="glass-panel">
+                    <h3>Diagnóstico Web (Nivel de madurez: 7.8/10)</h3>
+                    <div class="chart-container mt-1">
+                        <canvas id="radarChart"></canvas>
+                    </div>
+                </div>
+                <div class="glass-panel">
+                    <h3>Fortalezas Actuales</h3>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i> Excelente identidad de marca.</li>
+                        <li><i class="fa-solid fa-check"></i> Compra de entradas visible.</li>
+                        <li><i class="fa-solid fa-check"></i> Información clara (precios, horarios).</li>
+                        <li><i class="fa-solid fa-check"></i> Buen uso de prueba social (TripAdvisor, Google).</li>
+                    </ul>
+                    <h3 class="mt-2 color-warning">Oportunidades de Mejora</h3>
+                    <ul>
+                        <li>Vende información, no logra emocionar/hacer sentir.</li>
+                        <li><strong>Ausencia de Tour Virtual 360°.</strong> Poca inmersión.</li>
+                        <li>Falta de mapa inteligente (rutas, tiempos).</li>
+                        <li>No existe personalización según usuario (familia, parejas).</li>
+                        <li>Falta de storytelling y planificador inteligente.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass-panel mb-2">
+                <h3>Plan de Desarrollo (Fases)</h3>
+                <div class="phase-timeline">
+                    <div class="phase-item">
+                        <div class="phase-badge">Fase 1</div>
+                        <div><strong>Tour Virtual 360°:</strong> +250 puntos panorámicos distribuidos en el parque.</div>
+                    </div>
+                    <div class="phase-item">
+                        <div class="phase-badge">Fase 2</div>
+                        <div><strong>Hotspots Interactivos:</strong> Descripciones, altura mínima, espera, videos.</div>
+                    </div>
+                    <div class="phase-item">
+                        <div class="phase-badge">Fase 3</div>
+                        <div><strong>Mapa Inteligente:</strong> Navegación similar a Google Maps en el parque.</div>
+                    </div>
+                    <div class="phase-item">
+                        <div class="phase-badge">Fase 4</div>
+                        <div><strong>Planificador:</strong> Rutas por niños, adultos, aventura, gastronomía, etc.</div>
+                    </div>
+                    <div class="phase-item">
+                        <div class="phase-badge">Fase 5</div>
+                        <div><strong>Inmersión:</strong> Audio ambiental, drones, vistas históricas.</div>
+                    </div>
+                    <div class="phase-item">
+                        <div class="phase-badge">Fase 6</div>
+                        <div><strong>Integración Comercial:</strong> Botón de compra directo desde el Tour Virtual.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: ROI -->
+        <section id="view-roi" class="view-section animate-fade-in" style="display: none;">
+            <header class="section-header">
+                <h1>Retorno de Inversión (ROI)</h1>
+                <p>Impacto económico, simulación de conversión y viabilidad del proyecto</p>
+            </header>
+
+            <div class="glass-panel mb-2 highlight-border">
+                <h3>11 & 15. Impacto Económico y Conversión</h3>
+                <p>Visitantes digitales base: 2.500.000 (Aprox). Conversión actual estimada: 8% (200.000 compras).</p>
+                <div class="chart-container mt-1">
+                    <canvas id="roiBarChart"></canvas>
+                </div>
+                <p class="mt-1">Si el recorrido 360° logra aumentar la conversión apenas entre un 1% y un 3%, el impacto económico (con Ticket Promedio de $75,000 COP) es de miles de millones de pesos.</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-panel">
+                    <h3>Recuperación de la Inversión (Break Even)</h3>
+                    <p>Inversión total estimada: <strong>$90 Millones COP</strong> (Incluye capturas, desarrollo, UX/UI, SEO, integración).</p>
+                    
+                    <ul class="mt-1">
+                        <li>$90.000.000 ÷ $90.000 (valor estimado de pasaporte/consumo) = <strong>1.000 entradas adicionales.</strong></li>
+                    </ul>
+                    
+                    <div class="roi-highlight mt-1">
+                        <h4>Punto de Equilibrio: 1.000 visitantes</h4>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 15%;"></div>
+                        </div>
+                        <p>Solo 0,11% del flujo anual total</p>
+                    </div>
+                    
+                    <p class="mt-1">Si el proyecto logra atraer o convertir únicamente <strong>1 de cada 920 visitantes adicionales</strong>, la inversión queda totalmente pagada.</p>
+                </div>
+                
+                <div class="glass-panel bg-gradient-success">
+                    <h3>Conclusión Ejecutiva</h3>
+                    <p>El Parque del Café ya posee un alto reconocimiento, pero hay una brecha digital en la decisión de compra.</p>
+                    <ul>
+                        <li><strong>Riesgo Financiero:</strong> Extremadamente bajo (0.12% de los ingresos por boletería anual).</li>
+                        <li><strong>Retorno:</strong> Rápido (4 a 20 días dependiendo del escenario).</li>
+                        <li><strong>Estrategia:</strong> Adoptar mejores prácticas mundiales de UX inmersiva.</li>
+                    </ul>
+                    <p class="mt-1">Incorporar un tour 360° no significa imitar a Disney, sino adoptar una práctica consolidada que responde a conocer, explorar y generar confianza antes de comprar, resultando en mayores ventas y posicionamiento orgánico.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
